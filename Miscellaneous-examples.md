@@ -1,7 +1,5 @@
 # `echo $(cat)`
 
-`echo -e "abc\ndef\n" |`
-
 ```
-hawk -O' ' -m id
+echo -e "abc\ndef\n" | hawk -O' ' -m id
 ```
